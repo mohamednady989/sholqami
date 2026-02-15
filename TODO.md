@@ -1,0 +1,15 @@
+- [x] Update indx.html with header, hero, about, services sections
+- [x] Update style.css with responsive styles, colors, RTL support
+- [x] Add Font Awesome link
+- [x] Add language switcher for English/Arabic
+- [x] Add Portfolio section with projects and images
+- [x] Add Team section with members
+- [x] Update script.js for new sections translations
+- [x] Test responsiveness
+- [x] Create profile page for Engineer Mohamed Nadi
+- [x] Replace "Get Quotation" button with animated "sholqami" text
+- [x] Add remaining CSS styles for skills section and animated text
+- [x] Add IDs to skill elements for translation
+- [x] Add IDs to all elements in mohamed-nadi.html for translation
+- [x] Add push notifications
+- [x] Add localStorage to persist language preference
